@@ -1,5 +1,9 @@
 # practical-java
 
+> A hands-on learning repository containing exercises, experiments, and small projects.
+
+## Overview
+
 Exercises and projects in **Java** completed as part of my Software Engineering studies at **CFI-CIRAS** (Brazzaville, Congo).
 
 This repository covers Java from core fundamentals to object-oriented design and real-world application development.
